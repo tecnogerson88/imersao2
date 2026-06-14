@@ -1,4 +1,4 @@
-const API = window.API_URL || 'http://localhost:3000';
+const API = window.API_URL || 'http://18.116.199.93:3000';
 
 async function fetchTasks() {
   const res = await fetch(`${API}/tasks`);
